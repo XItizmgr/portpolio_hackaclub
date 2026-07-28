@@ -5,8 +5,11 @@ My personal portfolio website to showcase my project and skill
 
 # Features
 -warm and cozy vibe for consumers 
--all device responsive 
+
+-All device responsive (mobile phone ,laptop,tablet )
+
 -hover animation on card and button 
+
 -one-click resume download 
 
 # Tech Stack

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="images/pp.png" type="image/x-icon">
   </head>
   <body>
     <header>
@@ -14,29 +15,28 @@
         </div>
 
         <ul class="nav_lists">
-          <li><a href="">Home</a></li>
-          <li><a href="">Skills</a></li>
-          <li><a href="">About</a></li>
-          <li><a href="">Contact</a></li>
+          <li><a href="#hero">About</a></li>
+          <li><a href="#project">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
         <a href="" download class="resume">Resume</a>
       </nav>
     </header>
     <main>
-      <section class="hero">
+      <section class="hero" id="hero">
         <div class="status-badge">
           <span class="status-dot"></span>
           <span class="status-text">Available for projects</span>
         </div>
         <div class="hero_img">
-          <img src="./pp.png" alt="Xitiz Mgr" />
+          <img src="./images/pp.png" alt="Xitiz Mgr" />
         </div>
         <div class="hero_text">
           <span class="intro">Hi i am Xitiz , a</span>
 
           <span class="typing_intro"></span>
         </div>
-        <p class="discriptions">A young man with the ambition of learning and creating the idea that come up in his mind @xitiz</p>
+        <p class="discriptions">A young man with the ambition of learning and creating the idea that comes up in his mind @xitiz</p>
         <div class="social-links">
           <a href="https://github.com/XItizmgr" alt="Github">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -53,6 +53,116 @@
               <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
             </svg>
           </a>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="projects_container">
+          <div class="projects_header">
+            <h2 class="main-title">Featured Projects</h2>
+            <a href="https://github.com/XItizmgr?tab=repositories" target="_blank">
+              View all projects
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="main_projects">
+            <div class="project_card">
+              <div class="img_wrapper">
+                <img src="images/FinTrack.png" alt="" />
+              </div>
+              <div class="card_container">
+                <div class="tags">
+                  <span class="tag">PYTHON</span>
+                  <span class="tag">FLASK</span>
+                  <span class="tag">MYSQL</span>
+                  <span class="tag">TAILWIND</span>
+                </div>
+                <h3 class="project_title">FinTrack</h3>
+                <p class="project_description">FinTrack is a fainance tracking website. Where u can manage your expense and income.</p>
+              </div>
+              <div class="card_footer">
+                <a href="https://github.com/XItizmgr/finance_tracker_app" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </a>
+                <a href="https://github.com/XItizmgr/finance_tracker_app" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    <path d="M3.6 7h16.8"></path>
+                    <path d="M3.6 17h16.8"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="project_card">
+              <div class="img_wrapper">
+                <img src="images/Heaven_roaster.png" alt="" />
+              </div>
+              <div class="card_container">
+                <div class="tags">
+                  <span class="tag">HTml</span>
+                  <span class="tag">css</span>
+                  <span class="tag">javaScripts</span>
+                </div>
+                <h3 class="project_title">Heaven_Roaster</h3>
+                <p class="project_description">A cozy vibe coffee website</p>
+              </div>
+              <div class="card_footer">
+                <a href="https://github.com/XItizmgr/Heaven-Roaster" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </a>
+                <a href="https://heaven-roaster.vercel.app/" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    <path d="M3.6 7h16.8"></path>
+                    <path d="M3.6 17h16.8"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="project_card">
+              <div class="img_wrapper">
+                <img src="images/Todo.png" alt="" />
+              </div>
+              <div class="card_container">
+                <div class="tags">
+                  <span class="tag">PYTHON</span>
+                  <span class="tag">FLASK</span>
+                  <span class="tag">SQlite</span>
+                </div>
+                <h3 class="project_title">Todo_ist</h3>
+                <p class="project_description">A simple todolist with minimal look</p>
+              </div>
+              <div class="card_footer">
+                <a href="https://github.com/XItizmgr/Todo_app" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </a>
+                <a href="https://todo-app-4ql2.onrender.com/login" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    <path d="M3.6 7h16.8"></path>
+                    <path d="M3.6 17h16.8"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </main>

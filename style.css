@@ -4,13 +4,17 @@
   --bg-card: #181615;
   --navbar-bg-color: #1f1814;
   --btn-color: #7d5029;
+  --card-border: rgba(255, 255, 255, 0.08);
 
+  --text-secondary: #999999;
   --text-main: #d2a07f;
   --text-muted: #a0978d;
 
   --accent-warm: #e07a5f;
   --accent-gold: #f4a261;
   --border-color: #2a2624;
+  --accent-tag-bg: #291e1d;
+  --accent-tag-text: #e07a5f;
 
   --font-mono: "JetBrains Mono", "Fira Code", monospace;
   --font-sans: "Inter", system-ui, sans-serif;
@@ -86,7 +90,7 @@ nav {
   align-items: center;
   justify-content: center;
   text-align: center;
-  min-height: 80vh;
+  min-height: 85vh;
   padding: 2rem 1rem;
 }
 .status-badge {
@@ -121,6 +125,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: center;
+  box-shadow: 0 0 100px #72503e;
 }
 .hero_img img {
   width: 100%;
@@ -188,38 +193,38 @@ nav {
     content: "Front";
   }
   12% {
-    content: "Front-";
+    content: "Front ";
   }
   14% {
-    content: "Front-E";
+    content: "Front E";
   }
   16% {
-    content: "Front-En";
+    content: "Front En";
   }
   18% {
-    content: "Front-End";
+    content: "Front End";
   }
   20% {
-    content: "Front-End ";
+    content: "Front End ";
   }
   22% {
-    content: "Front-End D";
+    content: "Front End D";
   }
   24% {
-    content: "Front-End Dev";
+    content: "Front End Dev";
   }
   26% {
-    content: "Front-End Develo";
+    content: "Front End Develo";
   }
   28%,
   40% {
-    content: "Front-End Developer";
+    content: "Front End Developer";
   }
   42% {
-    content: "Front-End Dev";
+    content: "Front End Dev";
   }
   44% {
-    content: "Front-End";
+    content: "Front End";
   }
   46% {
     content: "Front";
@@ -302,4 +307,140 @@ nav {
 .social-links a:hover {
   color: var(--accent-warm);
   transform: translateY(-3px);
+}
+#projects {
+  padding: 80px 24px;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+.projects_header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+.main-title {
+  font-size: 2.25rem;
+  font-weight: 600;
+  margin: 0;
+  color: #e3dbd8;
+}
+.projects_header a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+.projects_header a:hover {
+  color: var(--text-main);
+  transform: translateX(4px);
+}
+.main_projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+.project_card{
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.project_card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+.img_wrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #000;
+}
+.img_wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(110%);
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.project_card:hover .img_wrapper img{
+  filter: grayscale(80%) contrast(100%s);
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+.card_container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.tag {
+  background-color: var(--accent-tag-bg);
+  color: var(--accent-tag-text);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  transition: transform 0.3s ease-in;
+  cursor: pointer;
+}
+.tag:hover {
+  transform: translateY(-2px);
+}
+.project_title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: var(--text-main);
+}
+.project-description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 24px 0;
+  flex-grow: 1;
+}
+.card_footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  margin-top: auto;
+}
+.card_footer a {
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+.card_footer a svg {
+  stroke: var(--accent-gold);
+}
+
+@media (max-width: 600px) {
+  .projects-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
 }

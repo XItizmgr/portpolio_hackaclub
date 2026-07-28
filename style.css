@@ -344,7 +344,7 @@ nav {
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 24px;
 }
-.project_card{
+.project_card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: 16px;
@@ -377,7 +377,7 @@ nav {
   transition: all 0.3s ease;
 }
 
-.project_card:hover .img_wrapper img{
+.project_card:hover .img_wrapper img {
   filter: grayscale(80%) contrast(100%s);
   opacity: 1;
   transform: scale(1.03);
@@ -436,11 +436,86 @@ nav {
 .card_footer a svg {
   stroke: var(--accent-gold);
 }
+footer {
+  border: 1px solid var(--border-color);
+  padding: 60px 20px 30px;
+  color: var(--text-main);
+}
+.footer_container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.contact {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.email_link {
+  font-size: 1.2rem;
+  color: var(--accent-gold);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+.email_link:hover {
+  opacity: 0.8;
+}
+.footer_socials {
+  display: flex;
+  gap: 16px;
+}
+.footer_bottom_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_socials a svg {
+  stroke: var(--accent-gold);
+  transition:
+    transform 0.2s ease,
+    stroke 0.2s ease;
+}
+
+.footer_socials a:hover svg {
+  transform: translateY(-2px);
+  stroke: var(--text-main);
+}
+.footer_bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  gap: 20px;
+}
 
 @media (max-width: 600px) {
   .projects-header {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
+  }
+
+}
+@media(max-width:768px){
+    nav {
+    max-width: 90%;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+  }
+  .nav_lists{
+    gap: 14;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .nav_lists li a{
+    font-size: 0.9rem;
   }
 }

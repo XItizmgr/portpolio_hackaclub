@@ -1,87 +1,305 @@
 :root {
   --bg-main: #0f0f0f;
-  --navbar-bg-color:#1f1814;
-  --btn-color:#7d5029;
+  --bg-card: #181615;
+  --bg-card: #181615;
+  --navbar-bg-color: #1f1814;
+  --btn-color: #7d5029;
 
   --text-main: #d2a07f;
   --text-muted: #a0978d;
 
+  --accent-warm: #e07a5f;
+  --accent-gold: #f4a261;
+  --border-color: #2a2624;
 
   --font-mono: "JetBrains Mono", "Fira Code", monospace;
   --font-sans: "Inter", system-ui, sans-serif;
 }
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    background-color: var(--bg-main);
-    color: var(--text-main);
-    font-family: var(--font-sans);
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-sans);
 }
-html{
-    scroll-behavior:smooth ;
+html {
+  scroll-behavior: smooth;
 }
-header{
-    width: 100%;
+header {
+  width: 100%;
 }
-nav{
-    max-width: 1024px;
-    border: 2px #2c231c solid;
-    margin: auto;
-    margin-top: 10px;
-    display: flex;
-    padding: 10px 20px;
-    border-radius: 20px;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0px 0px 10px ;
+nav {
+  max-width: 1024px;
+  border: 2px #2c231c solid;
+  margin: auto;
+  margin-top: 10px;
+  display: flex;
+  padding: 10px 20px;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 0px 10px;
 }
-.logo-text{
-    font-family: var(--font-mono);
-    font-size: large;
-    font-weight: bold;
+.logo-text {
+  font-family: var(--font-mono);
+  font-size: large;
+  font-weight: bold;
 }
-.nav_lists{
-    display: flex;
-    gap: 20px;
-    margin: auto;
-}
-
-.nav_lists li{
-    list-style: none;
-}
-.nav_lists li a{
-    text-decoration: none;
-    color: var(--text-main);
-    font-weight: bold;
-    transition: all 0.5s ease-in-out;
-}
-.nav_lists li a:hover{
-     color: var(--text-muted);
-}
-.resume{
-    color: var(--btn-color);
-    text-decoration: none;
-    font-weight: bold;
-    background: #ffc598;
-    padding: 0.18rem 0.6rem;
-    border-radius: 20px;
-    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.resume:hover{
-    transform: translateY(-2px);
+.nav_lists {
+  display: flex;
+  gap: 20px;
+  margin: auto;
 }
 
-.hero{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    min-height: 80vh;
-    padding: 2rem 1rem;
+.nav_lists li {
+  list-style: none;
+}
+.nav_lists li a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: bold;
+  transition: all 0.5s ease-in-out;
+}
+.nav_lists li a:hover {
+  color: var(--text-muted);
+}
+.resume {
+  color: var(--btn-color);
+  text-decoration: none;
+  font-weight: bold;
+  background: #ffc598;
+  padding: 0.18rem 0.6rem;
+  border-radius: 20px;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.resume:hover {
+  transform: translateY(-2px);
 }
 
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 80vh;
+  padding: 2rem 1rem;
+}
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  background-color: rgba(224, 122, 95, 0.08);
+  border: 1px solid rgba(224, 122, 95, 0.25);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent-warm);
+  margin-bottom: 2rem;
+}
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background-color: var(--accent-warm);
+  border-radius: 50%;
+  box-shadow: 0 0 6px var(--accent-warm);
+}
+
+.hero_img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero_text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.typing_intro {
+  color: var(--accent-warm);
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  text-shadow: 0 0 12px rgba(224, 122, 95, 0.3);
+}
+.typing_intro::after {
+  content: "";
+  position: absolute;
+  right: -8px;
+  top: 15%;
+  height: 75%;
+  width: 3px;
+  background-color: var(--accent-gold);
+  box-shadow: 0 0 8px var(--accent-gold);
+  animation: blink 0.8s step-end infinite;
+}
+.typing_intro::before {
+  content: "";
+  animation: typewords 7s infinite;
+}
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+@keyframes typewords {
+  0% {
+    content: "";
+  }
+  2% {
+    content: "F";
+  }
+  4% {
+    content: "Fr";
+  }
+  6% {
+    content: "Fro";
+  }
+  8% {
+    content: "Fron";
+  }
+  10% {
+    content: "Front";
+  }
+  12% {
+    content: "Front-";
+  }
+  14% {
+    content: "Front-E";
+  }
+  16% {
+    content: "Front-En";
+  }
+  18% {
+    content: "Front-End";
+  }
+  20% {
+    content: "Front-End ";
+  }
+  22% {
+    content: "Front-End D";
+  }
+  24% {
+    content: "Front-End Dev";
+  }
+  26% {
+    content: "Front-End Develo";
+  }
+  28%,
+  40% {
+    content: "Front-End Developer";
+  }
+  42% {
+    content: "Front-End Dev";
+  }
+  44% {
+    content: "Front-End";
+  }
+  46% {
+    content: "Front";
+  }
+  48% {
+    content: "Fr";
+  }
+  50% {
+    content: "";
+  }
+  52% {
+    content: "P";
+  }
+  54% {
+    content: "Py";
+  }
+  56% {
+    content: "Pyt";
+  }
+  58% {
+    content: "Pyth";
+  }
+  60% {
+    content: "Pytho";
+  }
+  62% {
+    content: "Python";
+  }
+  64% {
+    content: "Python ";
+  }
+  66% {
+    content: "Python D";
+  }
+  68% {
+    content: "Python Dev";
+  }
+  70% {
+    content: "Python Develo";
+  }
+  72%,
+  88% {
+    content: "Python Developer";
+  }
+  90% {
+    content: "Python Dev";
+  }
+  92% {
+    content: "Python";
+  }
+  94% {
+    content: "Pyt";
+  }
+  96% {
+    content: "P";
+  }
+  98%,
+  100% {
+    content: "";
+  }
+}
+
+.discriptions {
+  max-width: 580px;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+.social-links {
+  display: flex;
+  gap: 1.25rem;
+}
+.social-links a {
+  color: var(--text-muted);
+  transition:
+    color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.social-links a:hover {
+  color: var(--accent-warm);
+  transform: translateY(-3px);
+}
